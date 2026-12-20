@@ -17,12 +17,12 @@ For each vulnerability in the portfolio:
 
 ## Demo run (synthetic data)
 
-The bundled sample portfolio is **synthetic/demo data** (5 illustrative vulnerabilities, CVSS 5.3–9.8). A demo run gives approximately:
+The bundled sample portfolio is **synthetic/demo data** (5 illustrative vulnerabilities, CVSS 5.3–9.8). The verified demo run (seed 42) gives:
 
 | Metric | Demo value |
 | --- | --- |
-| Expected Annual Loss (mean) | ≈ Rs 110 lakh |
-| VaR95 (95th percentile) | ≈ Rs 268.5 lakh |
+| Expected Annual Loss (mean) | Rs 121.9 lakh |
+| VaR95 (95th percentile) | Rs 389.8 lakh |
 
 These are illustrative demo figures from synthetic inputs, not measurements of any real organisation.
 
